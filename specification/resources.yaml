@@ -46,14 +46,19 @@ resources:
     url: https://github.com/jwkruisselbrink/sbml-pbk-utils
     group: tools
 
-  - title: EuroMix PBK re-implementation
-    description: FAIR PBK re-implementation of the EuroMix PBK model in Antimony.
+  - title: EuroMix PBK reimplementation (Tebby et al. 2020)
+    description: FAIR reimplementation of the EuroMix PBK model.
     url: https://github.com/rivm-syso/euromix-to-sbml/
     group: models
 
-  - title: PFAS PBK model
-    description: Antimony implementation of PFAS PBK kinetics based on the model presented by Westerhout et al. (2024).
-    url: https://github.com/rivm-syso/pfasPBK
+  - title: PBK model Cadmium (Gastellu et al. 2026)
+    description: Revision and FAIR reimplementation of the PFAS PBK model developed by Gastellu et al. (2026).
+    url: https://github.com/fair-pbk/pbk-cd-gastellu-2026
+    group: models
+
+  - title: PBK model PFAS (Westerhout et al. 2024)
+    description: FAIR reimplementation of the PFAS PBK model developed by Westerhout et al. (2024).
+    url: https://github.com/fair-pbk/pbk-pfas-westerhout-2024
     group: models
 
   - title: FAIR PBK demonstration models

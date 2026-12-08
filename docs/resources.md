@@ -34,9 +34,10 @@ Open source PBK models that are developed to comply with the FAIR PBK standard.
 
 | Resource | Description |
 |---|---|
-| [EuroMix PBK re-implementation](https://github.com/rivm-syso/euromix-to-sbml/) | FAIR PBK re-implementation of the EuroMix PBK model in Antimony. |
+| [EuroMix PBK reimplementation (Tebby et al. 2020)](https://github.com/rivm-syso/euromix-to-sbml/) | FAIR reimplementation of the EuroMix PBK model. |
 | [FAIR PBK demonstration models](https://github.com/rivm-syso/pbk-demo-models) | Collection of small Antimony PBK example models illustrating different modelling choices and translations to PBK implementations. |
-| [PFAS PBK model](https://github.com/rivm-syso/pfasPBK) | Antimony implementation of PFAS PBK kinetics based on the model presented by Westerhout et al. (2024). |
+| [PBK model Cadmium (Gastellu et al. 2026)](https://github.com/fair-pbk/pbk-cd-gastellu-2026) | Revision and FAIR reimplementation of the PFAS PBK model developed by Gastellu et al. (2026). |
+| [PBK model PFAS (Westerhout et al. 2024)](https://github.com/fair-pbk/pbk-pfas-westerhout-2024) | FAIR reimplementation of the PFAS PBK model developed by Westerhout et al. (2024). |
 
 
 ## Generic tools and resources
