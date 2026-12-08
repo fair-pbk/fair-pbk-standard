@@ -12,7 +12,7 @@ The FAIR PBK standard sets out rules for publishing PBK model code as digital ob
 
 | ID | Rule | Description | Motivation |
 |----|------|-------------|------------|
-| **F01** | Use SBML L3 v2+ XML | PBK model implementations should be published in *xml* file format using the [Systems Biology Markup Language (SBML)](https://sbml.org/) level 3 version 2 or higher. | Widely supported, machine-readable |
+| **F01** | Use SBML level 3 version 2 | PBK model implementations should be published in *xml* file format using the [Systems Biology Markup Language (SBML)](https://sbml.org/) level 3 version 2 or higher. | Widely supported, machine-readable |
 | **F02** | Annotate model and elements with SBML annotation scheme | The model and model elements described by the SBML file should be annotated using the therefore available annotation scheme (see [SBML specification](https://identifiers.org/combine.specifications:sbml.level-3.version-2.core.release-2)). | Enables semantic clarity and interoperability |
 | **F03** | Specify units via SBML unit definitions | The units of the model and model elements described by the SBML file should specified using the therefore available system for unit definitions (see [SBML specification](https://identifiers.org/combine.specifications:sbml.level-3.version-2.core.release-2)). | Ensures consistency accross tools and prevents scaling/interpretation errors |
 

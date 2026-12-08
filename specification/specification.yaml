@@ -1,7 +1,7 @@
 rules:
 
   - id: F01
-    name: "Use SBML L3 v2+ XML"
+    name: "Use SBML level 3 version 2"
     description: "PBK model implementations should be published in *xml* file format using the [Systems Biology Markup Language (SBML)](https://sbml.org/) level 3 version 2 or higher."
     category: file format
     motivation: "Widely supported, machine-readable"
