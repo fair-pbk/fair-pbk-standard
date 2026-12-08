@@ -1,5 +1,5 @@
 Jinja2>=3.1.6
-PyYAML>=6.0
+PyYAML>=6.0.4
 python-libsbml>=5.20.5
 sbmlpbkutils @ git+https://github.com/jwkruisselbrink/sbml-pbk-utils.git@v0.47.0
-zensical>=0.0.36
+zensical>=0.1.5
