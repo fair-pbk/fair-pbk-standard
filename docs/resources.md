@@ -6,18 +6,6 @@ hide:
 The following resources provide the building blocks of the FAIR PBK standard.
 
 
-## Ontologies and standards
-
-The FAIR PBK standard builds upon the following existing standards and ontologies.
-
-| Resource | Description |
-|---|---|
-| [ChEBI](https://www.ebi.ac.uk/chebi/) | Chemical Entities of Biological Interest - ontology for chemical identifiers. |
-| [NCBI Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy) | Database for controlled terminology of animal species. |
-| [PBPKO](https://insilicovida-research-lab.github.io/pbpko/) | Ontology for annotation of PBK model elements (compartments, species, parameters). |
-| [SBML](https://sbml.org/) | The Systems Biology Markup Language (SBML) is the selected harmonized exchange format for PBK models. |
-
-
 ## FAIR PBK tools
 
 Tools supporting development of PBK models compliant with the FAIR PBK standard.
@@ -50,4 +38,16 @@ Generic resources, not specific to the FAIR PBK standard, supporting development
 | [libSBML (Python)](https://github.com/sbmlteam/python-libsbml) | Official Python bindings for libSBML providing core functionality to create, manipulate, annotate, validate, and read/write SBML models. |
 | [SBMLutils (Python)](https://github.com/matthiaskoenig/sbmlutils) | Python utilities for manipulation and annotation of SBML models; a major source of inspiration for the SBML PBK Utils package. |
 | [WebIridium](https://sys-bio.github.io/WebIridium) | A web-based tool for simulation and analysis of (SBML/Antimony) biological models. |
+
+
+## Ontologies and standards
+
+The FAIR PBK standard builds upon the following existing standards and ontologies.
+
+| Resource | Description |
+|---|---|
+| [ChEBI](https://www.ebi.ac.uk/chebi/) | Chemical Entities of Biological Interest - ontology for chemical identifiers. |
+| [NCBI Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy) | Database for controlled terminology of animal species. |
+| [PBPKO](https://insilicovida-research-lab.github.io/pbpko/) | Ontology for annotation of PBK model elements (compartments, species, parameters). |
+| [SBML](https://sbml.org/) | The Systems Biology Markup Language (SBML) is the selected harmonized exchange format for PBK models. |
 

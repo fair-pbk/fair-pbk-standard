@@ -1,8 +1,4 @@
 resource_groups:
-  - id: ontologies
-    title: Ontologies and standards
-    description: The FAIR PBK standard builds upon the following existing standards and ontologies.
-
   - id: tools
     title: FAIR PBK tools
     description: Tools supporting development of PBK models compliant with the FAIR PBK standard.
@@ -14,6 +10,11 @@ resource_groups:
   - id: generic
     title: Generic tools and resources
     description: Generic resources, not specific to the FAIR PBK standard, supporting development of (SBML) FAIR PBK models.
+
+  - id: ontologies
+    title: Ontologies and standards
+    description: The FAIR PBK standard builds upon the following existing standards and ontologies.
+
 
 resources:
   - title: SBML
